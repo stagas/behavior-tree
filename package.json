@@ -1,5 +1,5 @@
 {
-  "name": "behavior-tree",
+  "name": "@stagas/behavior-tree",
   "version": "1.0.0",
   "description": "Behavior tree implementation in TypeScript",
   "main": "index.ts",
