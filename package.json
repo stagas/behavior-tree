@@ -1,0 +1,20 @@
+{
+  "name": "behavior-tree",
+  "version": "1.0.0",
+  "description": "Behavior tree implementation in TypeScript",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "test": "echo ok"
+  },
+  "keywords": [
+    "behavior",
+    "tree",
+    "ai"
+  ],
+  "author": "stagas <gstagas@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}
